@@ -1,0 +1,1952 @@
+/* =================================
+   ADMIN LOGIN STYLE
+================================= */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        135deg,
+        #111827,
+        #1e3a8a
+    );
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+
+
+
+
+
+/* Login Wrapper */
+
+.admin-login{
+
+    width:100%;
+    padding:20px;
+
+}
+
+
+
+
+
+/* Login Card */
+
+.login-card{
+
+
+    max-width:420px;
+
+    margin:auto;
+
+    background:#ffffff;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,0.25);
+
+
+}
+
+
+
+
+
+/* Logo */
+
+.logo{
+
+
+    text-align:center;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+
+
+.login-card h2{
+
+
+    text-align:center;
+
+    font-size:26px;
+
+    color:#111827;
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+.login-card p{
+
+
+    text-align:center;
+
+    color:#6b7280;
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+
+
+/* Form */
+
+
+.form-group{
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+.form-group label{
+
+
+    display:block;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+    color:#374151;
+
+
+}
+
+
+
+
+.form-group input{
+
+
+    width:100%;
+
+    height:48px;
+
+    padding:0 15px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+
+}
+
+
+
+.form-group input:focus{
+
+
+    border-color:#2563eb;
+
+    box-shadow:
+    0 0 0 3px rgba(37,99,235,.15);
+
+
+}
+
+
+
+
+
+/* Remember */
+
+
+.remember{
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    font-size:14px;
+
+
+}
+
+
+
+.remember a{
+
+
+    color:#2563eb;
+
+    text-decoration:none;
+
+
+}
+
+
+
+
+
+/* Button */
+
+
+.login-btn{
+
+
+    width:100%;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+
+}
+
+
+
+.login-btn:hover{
+
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+
+}
+
+
+
+
+
+
+/* Mobile */
+
+
+@media(max-width:480px){
+
+
+.login-card{
+
+
+    padding:25px;
+
+}
+
+
+
+.login-card h2{
+
+
+    font-size:22px;
+
+
+}
+
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =================================
+   ADMIN DASHBOARD STYLE
+================================= */
+
+
+
+body{
+
+    background:#f4f6f9;
+
+}
+
+
+
+
+/* Layout */
+
+
+.admin-layout{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+
+
+
+
+
+/* Sidebar */
+
+
+.sidebar{
+
+    width:270px;
+
+    background:#111827;
+
+    color:white;
+
+    padding:30px 20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    position:fixed;
+
+    height:100vh;
+
+}
+
+
+
+.admin-logo{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    margin-bottom:40px;
+
+    color:#f5b700;
+
+    text-align:center;
+
+}
+
+
+
+
+
+.sidebar-menu{
+
+    list-style:none;
+
+    flex:1;
+
+}
+
+
+
+.sidebar-menu li{
+
+    margin-bottom:10px;
+
+}
+
+
+
+.sidebar-menu a{
+
+    display:block;
+
+    padding:14px 18px;
+
+    color:#cbd5e1;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+
+
+.sidebar-menu a:hover,
+.sidebar-menu .active a{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+
+
+
+
+
+.logout-btn{
+
+    border:none;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    background:#dc2626;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+}
+
+
+
+
+
+
+
+
+
+/* Main Content */
+
+
+.dashboard-content{
+
+    margin-left:270px;
+
+    width:100%;
+
+    padding:35px;
+
+}
+
+
+
+
+
+
+
+/* Header */
+
+
+.dashboard-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+
+
+.dashboard-header h1{
+
+    font-size:36px;
+
+    color:#111827;
+
+}
+
+
+
+.dashboard-header p{
+
+    color:#6b7280;
+
+}
+
+
+
+
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:white;
+
+    padding:10px 15px;
+
+    border-radius:30px;
+
+}
+
+
+
+.profile img{
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50%;
+
+}
+
+
+
+
+
+
+
+
+/* Stats Cards */
+
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin-bottom:35px;
+
+}
+
+
+
+.dashboard-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.06);
+
+}
+
+
+
+.dashboard-card .icon{
+
+    width:55px;
+
+    height:55px;
+
+    background:#eff6ff;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:15px;
+
+    font-size:25px;
+
+}
+
+
+
+.dashboard-card h3{
+
+    font-size:30px;
+
+    color:#111827;
+
+}
+
+
+
+.dashboard-card p{
+
+    color:#6b7280;
+
+}
+
+
+
+
+
+
+
+
+
+/* Dashboard Grid */
+
+
+.dashboard-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:25px;
+
+}
+
+
+
+
+
+.panel{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.06);
+
+}
+
+
+
+.panel-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.panel-header a{
+
+    color:#2563eb;
+
+    text-decoration:none;
+
+}
+
+
+
+
+
+
+
+/* Table */
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+
+th{
+
+    text-align:left;
+
+    color:#6b7280;
+
+    font-size:14px;
+
+    padding:15px;
+
+}
+
+
+
+td{
+
+    padding:15px;
+
+    border-top:1px solid #eee;
+
+}
+
+
+
+
+
+.status{
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+}
+
+
+
+.available{
+
+    background:#dcfce7;
+
+    color:#166534;
+
+}
+
+
+
+.sold{
+
+    background:#fee2e2;
+
+    color:#991b1b;
+
+}
+
+
+
+
+
+
+
+
+/* Booking Items */
+
+
+.booking-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 0;
+
+    border-bottom:1px solid #eee;
+
+}
+
+
+
+.booking-item h4{
+
+    margin-bottom:5px;
+
+}
+
+
+
+.booking-item p{
+
+    color:#6b7280;
+
+}
+
+
+
+
+
+
+
+/* Quick Actions */
+
+
+.quick-actions{
+
+    margin-top:30px;
+
+}
+
+
+
+.quick-actions h2{
+
+    margin-bottom:20px;
+
+}
+
+
+
+.quick-actions div{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+
+
+.quick-actions a{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:15px 25px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+}
+
+
+
+
+
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:1200px){
+
+
+.stats-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+.dashboard-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+}
+
+
+
+@media(max-width:768px){
+
+
+.sidebar{
+
+    position:relative;
+
+    width:100%;
+
+    height:auto;
+
+}
+
+
+
+.admin-layout{
+
+    flex-direction:column;
+
+}
+
+
+
+.dashboard-content{
+
+    margin-left:0;
+
+    padding:20px;
+
+}
+
+
+
+.dashboard-header{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+}
+
+
+
+.stats-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.quick-actions div{
+
+    flex-direction:column;
+
+}
+
+
+
+table{
+
+    overflow-x:auto;
+
+    display:block;
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* =================================
+   MANAGE CARS PAGE
+================================= */
+
+
+/* Header Button */
+
+.dashboard-header .login-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:14px 25px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    display:inline-block;
+
+    transition:.3s;
+
+}
+
+
+.dashboard-header .login-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+
+
+
+
+/* Filters */
+
+
+.car-filters{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    margin-bottom:30px;
+
+    display:flex;
+
+    gap:20px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.06);
+
+}
+
+
+
+.car-filters input,
+.car-filters select{
+
+
+    height:48px;
+
+    padding:0 15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+
+
+.car-filters input{
+
+    flex:1;
+
+}
+
+
+
+
+.car-filters input:focus,
+.car-filters select:focus{
+
+    border-color:#2563eb;
+
+}
+
+
+
+
+
+
+
+
+/* Table Image */
+
+
+.table-car-img{
+
+    width:70px;
+
+    height:50px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+}
+
+
+
+
+
+
+
+
+/* Action Buttons */
+
+
+.edit-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:8px 15px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    font-size:14px;
+
+    margin-right:8px;
+
+}
+
+
+
+.edit-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+
+.delete-btn{
+
+    background:#dc2626;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 15px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+}
+
+
+
+.delete-btn:hover{
+
+    background:#b91c1c;
+
+}
+
+
+
+
+
+
+
+
+
+/* Table Hover */
+
+
+#carsTable tbody tr{
+
+    transition:.3s;
+
+}
+
+
+#carsTable tbody tr:hover{
+
+    background:#f8fafc;
+
+}
+
+
+
+
+
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:768px){
+
+
+.car-filters{
+
+    flex-direction:column;
+
+}
+
+
+
+.car-filters input,
+.car-filters select{
+
+    width:100%;
+
+}
+
+
+
+#carsTable{
+
+    min-width:800px;
+
+}
+
+
+
+}
+
+
+
+/* =================================
+   ADD CAR PAGE
+================================= */
+
+
+/* Form Panel */
+
+.form-panel{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.06);
+
+}
+
+
+
+
+
+
+
+/* Form Grid */
+
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+
+
+
+
+
+/* Form Group */
+
+
+.admin-form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+
+
+
+.admin-form-group.full{
+
+    grid-column:1/-1;
+
+}
+
+
+
+
+
+.admin-form-group label{
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:#374151;
+
+}
+
+
+
+
+
+.admin-form-group input,
+.admin-form-group select,
+.admin-form-group textarea{
+
+
+    width:100%;
+
+    height:48px;
+
+    padding:0 15px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+
+
+
+
+.admin-form-group textarea{
+
+
+    height:140px;
+
+    padding:15px;
+
+    resize:none;
+
+}
+
+
+
+
+
+.admin-form-group input:focus,
+.admin-form-group select:focus,
+.admin-form-group textarea:focus{
+
+
+    border-color:#2563eb;
+
+    box-shadow:
+
+    0 0 0 3px rgba(37,99,235,.15);
+
+
+}
+
+
+
+
+
+
+
+
+/* Save Button */
+
+
+.save-btn{
+
+
+    margin-top:30px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+
+}
+
+
+
+
+.save-btn:hover{
+
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+
+}
+
+
+
+
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:900px){
+
+
+.form-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+}
+
+
+
+@media(max-width:600px){
+
+
+.form-panel{
+
+    padding:25px;
+
+}
+
+
+
+.save-btn{
+
+    width:100%;
+
+}
+
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =================================
+   EDIT CAR PAGE
+================================= */
+
+
+/* Image Preview */
+
+
+.edit-preview{
+
+    width:300px;
+
+    height:200px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    border:1px solid #e5e7eb;
+
+    margin-top:10px;
+
+}
+
+
+
+
+
+
+/* Edit Actions */
+
+
+.edit-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    margin-top:30px;
+
+}
+
+
+
+
+
+.edit-actions .save-btn{
+
+    margin-top:0;
+
+}
+
+
+
+
+
+
+
+.edit-actions .delete-btn{
+
+    padding:15px 35px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    border-radius:12px;
+
+}
+
+
+
+
+
+
+
+/* Delete Button Hover */
+
+
+.delete-btn{
+
+    transition:.3s;
+
+}
+
+
+.delete-btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+
+
+
+
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:600px){
+
+
+.edit-preview{
+
+    width:100%;
+
+    height:220px;
+
+}
+
+
+
+.edit-actions{
+
+    flex-direction:column;
+
+}
+
+
+
+.edit-actions button{
+
+    width:100%;
+
+}
+
+
+
+}
+
+
+
+
+/* =================================
+   BOOKINGS PAGE
+================================= */
+
+
+/* Customer Info */
+
+
+.customer strong{
+
+    display:block;
+
+    color:#111827;
+
+    margin-bottom:5px;
+
+}
+
+
+.customer p{
+
+    color:#6b7280;
+
+    font-size:13px;
+
+}
+
+
+
+
+
+
+
+/* Booking Status */
+
+
+.status.pending{
+
+    background:#fef3c7;
+
+    color:#92400e;
+
+}
+
+
+
+.status.approved{
+
+    background:#dcfce7;
+
+    color:#166534;
+
+}
+
+
+
+.status.cancelled{
+
+    background:#fee2e2;
+
+    color:#991b1b;
+
+}
+
+
+
+
+
+
+
+
+/* Action Buttons */
+
+
+.approve-btn{
+
+
+    background:#16a34a;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 14px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    margin-right:8px;
+
+    transition:.3s;
+
+}
+
+
+
+.approve-btn:hover{
+
+    background:#15803d;
+
+}
+
+
+
+
+
+
+.cancel-btn{
+
+
+    background:#dc2626;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 14px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    transition:.3s;
+
+}
+
+
+
+.cancel-btn:hover{
+
+    background:#b91c1c;
+
+}
+
+
+
+
+
+
+
+
+/* Booking Table Hover */
+
+
+.panel table tbody tr{
+
+    transition:.3s;
+
+}
+
+
+
+.panel table tbody tr:hover{
+
+    background:#f8fafc;
+
+}
+
+
+
+
+
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:768px){
+
+
+.panel{
+
+    overflow-x:auto;
+
+}
+
+
+
+.panel table{
+
+    min-width:900px;
+
+}
+
+
+
+}
+
+
+
+/* =================================
+   INQUIRIES PAGE
+================================= */
+
+
+/* Inquiry Status */
+
+
+.status.new{
+
+    background:#dbeafe;
+
+    color:#1d4ed8;
+
+}
+
+
+
+.status.replied{
+
+    background:#dcfce7;
+
+    color:#166534;
+
+}
+
+
+
+
+
+
+
+
+/* Reply Button */
+
+
+.reply-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 15px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    margin-right:8px;
+
+    transition:.3s;
+
+}
+
+
+
+.reply-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+
+
+
+
+
+/* Delete Button */
+
+
+.delete-btn{
+
+    background:#dc2626;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 15px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    transition:.3s;
+
+}
+
+
+
+.delete-btn:hover{
+
+    background:#b91c1c;
+
+}
+
+
+
+
+
+
+
+/* Message Column */
+
+
+.panel td:nth-child(3){
+
+    max-width:300px;
+
+    color:#4b5563;
+
+    line-height:1.5;
+
+}
+
+
+
+
+
+
+
+
+/* Mobile */
+
+
+@media(max-width:768px){
+
+
+.panel{
+
+    overflow-x:auto;
+
+}
+
+
+
+.panel table{
+
+    min-width:1000px;
+
+}
+
+
+}
+
+
+

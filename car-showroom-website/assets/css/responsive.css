@@ -1,0 +1,268 @@
+/* ==========================
+   Tablet Responsive
+========================== */
+
+@media (max-width: 992px) {
+
+
+    .navbar {
+        flex-wrap: wrap;
+        gap:20px;
+    }
+
+
+    .nav-links {
+
+        gap:20px;
+
+    }
+
+
+
+    .hero {
+
+        flex-direction:column;
+        text-align:center;
+
+    }
+
+
+    .hero-content,
+    .hero-image {
+
+        width:100%;
+
+    }
+
+
+    .hero-content h1 {
+
+        font-size:45px;
+
+    }
+
+
+    .hero-buttons {
+
+        justify-content:center;
+
+    }
+
+
+
+
+    .car-container {
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+
+    .feature-container {
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+
+    .brand-list {
+
+        flex-wrap:wrap;
+        gap:40px;
+
+    }
+
+
+
+    .footer {
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+}
+
+
+
+
+
+/* ==========================
+   Mobile Responsive
+========================== */
+
+
+@media (max-width:768px) {
+
+
+
+    .header {
+
+        padding:20px;
+
+    }
+
+
+
+    .navbar {
+
+        flex-direction:column;
+
+    }
+
+
+
+    .nav-links {
+
+        flex-direction:column;
+        text-align:center;
+        width:100%;
+        gap:15px;
+
+    }
+
+
+
+    .navbar .btn {
+
+        width:100%;
+        text-align:center;
+
+    }
+
+
+
+
+
+    .hero {
+
+        padding:50px 20px;
+
+    }
+
+
+
+    .hero-content h1 {
+
+        font-size:36px;
+
+    }
+
+
+
+    .hero-content p {
+
+        font-size:16px;
+
+    }
+
+
+
+    .hero-buttons {
+
+        flex-direction:column;
+
+    }
+
+
+
+    .btn,
+    .btn-outline {
+
+        width:100%;
+        text-align:center;
+
+    }
+
+
+
+
+    .featured-cars,
+    .features,
+    .brands {
+
+        padding:50px 20px;
+
+    }
+
+
+
+    .featured-cars h2,
+    .brands h2,
+    .features h2 {
+
+        font-size:30px;
+
+    }
+
+
+
+
+    .car-container {
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+
+    .feature-container {
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+
+
+    .brand-list {
+
+        flex-direction:column;
+
+    }
+
+
+
+    .brand-list img {
+
+        width:90px;
+
+    }
+
+
+
+
+
+    .cta {
+
+        margin:30px 20px;
+        padding:40px 20px;
+
+    }
+
+
+
+    .cta h2 {
+
+        font-size:28px;
+
+    }
+
+
+
+
+    .footer {
+
+        grid-template-columns:1fr;
+        text-align:center;
+        padding:40px 20px;
+
+    }
+
+
+
+}

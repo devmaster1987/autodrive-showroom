@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inquiries | AutoDrive Admin</title>
+
+    <link rel="stylesheet" href="../assets/css/admin-style.css">
+
+</head>
+
+
+<body>
+
+
+    <div class="admin-layout">
+
+
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+
+            <div class="admin-logo">
+                🚗 AutoDrive
+            </div>
+
+
+
+            <ul class="sidebar-menu">
+
+
+                <li>
+                    <a href="dashboard.html">
+                        Dashboard
+                    </a>
+                </li>
+
+
+
+                <li>
+                    <a href="manage-cars.html">
+                        Manage Cars
+                    </a>
+                </li>
+
+
+
+                <li>
+                    <a href="add-car.html">
+                        Add Car
+                    </a>
+                </li>
+
+
+
+                <li>
+                    <a href="bookings.html">
+                        Bookings
+                    </a>
+                </li>
+
+
+
+                <li class="active">
+                    <a href="inquiries.html">
+                        Inquiries
+                    </a>
+                </li>
+
+
+
+            </ul>
+
+
+
+
+            <button class="logout-btn">
+                Logout
+            </button>
+
+
+        </aside>
+
+
+
+
+
+
+
+
+        <!-- Main Content -->
+
+
+        <main class="dashboard-content">
+
+
+
+
+
+            <header class="dashboard-header">
+
+
+                <div>
+
+                    <h1>
+                        Customer Inquiries
+                    </h1>
+
+
+                    <p>
+                        Manage customer messages and requests
+                    </p>
+
+
+                </div>
+
+
+            </header>
+
+
+
+
+
+
+
+
+
+            <!-- Search -->
+
+
+            <div class="car-filters">
+
+
+                <input type="text" placeholder="Search inquiry..." id="inquirySearch">
+
+
+
+                <select>
+
+
+                    <option>
+                        All Status
+                    </option>
+
+
+                    <option>
+                        New
+                    </option>
+
+
+                    <option>
+                        Replied
+                    </option>
+
+
+
+                </select>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Inquiry Table -->
+
+
+            <div class="panel">
+
+
+
+                <table>
+
+
+                    <thead>
+
+
+                        <tr>
+
+
+                            <th>
+                                Customer
+                            </th>
+
+
+                            <th>
+                                Contact
+                            </th>
+
+
+                            <th>
+                                Message
+                            </th>
+
+
+                            <th>
+                                Date
+                            </th>
+
+
+                            <th>
+                                Status
+                            </th>
+
+
+                            <th>
+                                Action
+                            </th>
+
+
+                        </tr>
+
+
+                    </thead>
+
+
+
+
+
+                    <tbody>
+
+
+
+                        <tr>
+
+
+                            <td>
+
+
+                                <div class="customer">
+
+                                    <strong>
+                                        John Smith
+                                    </strong>
+
+
+                                    <p>
+                                        Car Buyer
+                                    </p>
+
+
+                                </div>
+
+
+                            </td>
+
+
+
+
+
+                            <td>
+
+                                <p>
+                                    john@email.com
+                                </p>
+
+
+                                <p>
+                                    +1 555 111 222
+                                </p>
+
+
+                            </td>
+
+
+
+
+
+
+                            <td>
+
+                                Need details about BMW X5 financing.
+
+                            </td>
+
+
+
+
+
+                            <td>
+                                12 Aug 2026
+                            </td>
+
+
+
+
+
+                            <td>
+
+                                <span class="status new">
+                                    New
+                                </span>
+
+
+                            </td>
+
+
+
+
+
+                            <td>
+
+
+                                <button class="reply-btn">
+                                    Reply
+                                </button>
+
+
+                                <button class="delete-btn">
+                                    Delete
+                                </button>
+
+
+                            </td>
+
+
+
+                        </tr>
+
+
+
+
+
+
+
+
+
+                        <tr>
+
+
+                            <td>
+
+
+                                <div class="customer">
+
+                                    <strong>
+                                        Sarah Wilson
+                                    </strong>
+
+
+                                    <p>
+                                        Test Drive Request
+                                    </p>
+
+
+                                </div>
+
+
+                            </td>
+
+
+
+
+
+                            <td>
+
+                                <p>
+                                    sarah@email.com
+                                </p>
+
+
+                                <p>
+                                    +1 555 333 444
+                                </p>
+
+
+                            </td>
+
+
+
+
+
+
+                            <td>
+
+                                Interested in Mercedes C-Class.
+
+                            </td>
+
+
+
+
+
+                            <td>
+                                15 Aug 2026
+                            </td>
+
+
+
+
+
+                            <td>
+
+                                <span class="status replied">
+                                    Replied
+                                </span>
+
+
+                            </td>
+
+
+
+
+
+                            <td>
+
+
+                                <button class="reply-btn">
+                                    Reply
+                                </button>
+
+
+                                <button class="delete-btn">
+                                    Delete
+                                </button>
+
+
+                            </td>
+
+
+
+                        </tr>
+
+
+
+
+
+                    </tbody>
+
+
+                </table>
+
+
+
+            </div>
+
+
+
+
+
+
+
+        </main>
+
+
+
+    </div>
+
+
+
+
+
+
+
+    <script src="../assets/js/customer-data.js"></script>
+    <script src="../assets/js/inquiries.js"></script>
+
+
+</body>
+
+</html>

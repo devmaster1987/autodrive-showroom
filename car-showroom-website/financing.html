@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Car Financing | AutoDrive</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+
+
+<body>
+
+
+
+<!-- Header -->
+
+<header class="header">
+
+<nav class="navbar">
+
+
+<div class="logo">
+AutoDrive
+</div>
+
+
+
+<ul class="nav-links">
+
+<li>
+<a href="index.html">
+Home
+</a>
+</li>
+
+
+<li>
+<a href="cars.html">
+Cars
+</a>
+</li>
+
+
+<li>
+<a href="about.html">
+About
+</a>
+</li>
+
+
+<li>
+<a href="contact.html">
+Contact
+</a>
+</li>
+
+
+</ul>
+
+
+
+<a href="book-test-drive.html" class="btn">
+Book Drive
+</a>
+
+
+
+</nav>
+
+</header>
+
+
+
+
+
+
+
+
+
+<!-- Hero -->
+
+<section class="page-hero">
+
+
+<h1>
+Car Financing
+</h1>
+
+
+<p>
+Calculate your monthly installment easily
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- Calculator -->
+
+
+<section class="finance-section">
+
+
+
+
+
+<div class="calculator-card">
+
+
+<h2>
+EMI Calculator
+</h2>
+
+
+
+
+<form id="emiForm">
+
+
+
+
+
+<label>
+Car Price
+</label>
+
+
+<input 
+type="number"
+id="carPrice"
+placeholder="Enter car price"
+value="50000"
+>
+
+
+
+
+
+
+<label>
+Down Payment
+</label>
+
+
+<input 
+type="number"
+id="downPayment"
+placeholder="Enter down payment"
+value="5000"
+>
+
+
+
+
+
+
+<label>
+Interest Rate (%)
+</label>
+
+
+<input 
+type="number"
+id="interestRate"
+placeholder="Example 7"
+value="7"
+>
+
+
+
+
+
+
+<label>
+Loan Duration (Years)
+</label>
+
+
+<select id="loanYears">
+
+
+<option value="1">
+1 Year
+</option>
+
+
+<option value="3">
+3 Years
+</option>
+
+
+<option value="5" selected>
+5 Years
+</option>
+
+
+<option value="7">
+7 Years
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<button 
+class="btn"
+type="submit">
+
+Calculate EMI
+
+</button>
+
+
+
+</form>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="emi-result">
+
+
+<h2>
+Monthly Payment
+</h2>
+
+
+<div class="amount">
+
+$<span id="monthlyPayment">
+0
+</span>
+
+</div>
+
+
+
+
+<div class="loan-details">
+
+
+<p>
+Loan Amount:
+<strong>
+$<span id="loanAmount">
+0
+</span>
+</strong>
+</p>
+
+
+
+<p>
+Total Payment:
+<strong>
+$<span id="totalPayment">
+0
+</span>
+</strong>
+</p>
+
+
+
+</div>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- Benefits -->
+
+
+<section class="finance-benefits">
+
+
+<h2>
+Why Choose Our Financing?
+</h2>
+
+
+
+<div class="feature-container">
+
+
+<div class="feature-box">
+
+<h3>
+Low Interest
+</h3>
+
+<p>
+Competitive financing rates.
+</p>
+
+</div>
+
+
+
+
+<div class="feature-box">
+
+<h3>
+Flexible Plans
+</h3>
+
+<p>
+Choose payment duration.
+</p>
+
+</div>
+
+
+
+
+
+<div class="feature-box">
+
+<h3>
+Quick Approval
+</h3>
+
+<p>
+Fast and simple process.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<footer class="footer">
+
+
+<div>
+
+<h3>
+AutoDrive
+</h3>
+
+<p>
+Premium car showroom experience.
+</p>
+
+</div>
+
+
+
+<div>
+
+<h4>
+Links
+</h4>
+
+<a href="cars.html">
+Cars
+</a>
+
+
+<a href="contact.html">
+Contact
+</a>
+
+
+</div>
+
+
+
+<div>
+
+<h4>
+Contact
+</h4>
+
+<p>
+info@autodrive.com
+</p>
+
+
+</div>
+
+
+</footer>
+
+
+
+
+
+
+
+
+<script src="assets/js/calculator.js"></script>
+
+
+</body>
+
+</html>

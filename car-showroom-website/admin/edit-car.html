@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Car | AutoDrive Admin</title>
+
+    <link rel="stylesheet" href="../assets/css/admin-style.css">
+
+</head>
+
+
+<body>
+
+
+    <div class="admin-layout">
+
+
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+
+            <div class="admin-logo">
+                🚗 AutoDrive
+            </div>
+
+
+
+            <ul class="sidebar-menu">
+
+
+                <li>
+                    <a href="dashboard.html">
+                        Dashboard
+                    </a>
+                </li>
+
+
+
+                <li>
+                    <a href="manage-cars.html">
+                        Manage Cars
+                    </a>
+                </li>
+
+
+
+                <li>
+                    <a href="add-car.html">
+                        Add Car
+                    </a>
+                </li>
+
+
+
+                <li class="active">
+                    <a href="edit-car.html">
+                        Edit Car
+                    </a>
+                </li>
+
+
+
+                <li>
+                    <a href="bookings.html">
+                        Bookings
+                    </a>
+                </li>
+
+
+
+                <li>
+                    <a href="inquiries.html">
+                        Inquiries
+                    </a>
+                </li>
+
+
+            </ul>
+
+
+
+            <button class="logout-btn">
+                Logout
+            </button>
+
+
+        </aside>
+
+
+
+
+
+
+
+
+
+        <!-- Main -->
+
+
+        <main class="dashboard-content">
+
+
+
+
+
+            <header class="dashboard-header">
+
+
+                <div>
+
+                    <h1>
+                        Edit Car
+                    </h1>
+
+                    <p>
+                        Update vehicle information
+                    </p>
+
+
+                </div>
+
+
+
+            </header>
+
+
+
+
+
+
+
+
+
+            <div class="form-panel">
+
+
+                <form id="editCarForm">
+
+
+
+                    <div class="form-grid">
+
+
+
+
+
+                        <div class="admin-form-group">
+
+                            <label>
+                                Car Name
+                            </label>
+
+                            <input type="text" value="BMW X5">
+
+
+                        </div>
+
+
+
+
+
+
+
+
+                        <div class="admin-form-group">
+
+                            <label>
+                                Brand
+                            </label>
+
+
+                            <select>
+
+                                <option selected>
+                                    BMW
+                                </option>
+
+                                <option>
+                                    Toyota
+                                </option>
+
+                                <option>
+                                    Mercedes
+                                </option>
+
+                                <option>
+                                    Honda
+                                </option>
+
+
+                            </select>
+
+
+                        </div>
+
+
+
+
+
+
+
+
+                        <div class="admin-form-group">
+
+                            <label>
+                                Price
+                            </label>
+
+
+                            <input type="number" value="65000">
+
+
+                        </div>
+
+
+
+
+
+
+
+
+                        <div class="admin-form-group">
+
+                            <label>
+                                Year
+                            </label>
+
+
+                            <input type="number" value="2025">
+
+
+                        </div>
+
+
+
+
+
+
+
+
+                        <div class="admin-form-group">
+
+                            <label>
+                                Fuel Type
+                            </label>
+
+
+                            <select>
+
+
+                                <option selected>
+                                    Petrol
+                                </option>
+
+
+                                <option>
+                                    Diesel
+                                </option>
+
+
+                                <option>
+                                    Hybrid
+                                </option>
+
+
+                                <option>
+                                    Electric
+                                </option>
+
+
+                            </select>
+
+
+                        </div>
+
+
+
+
+
+
+
+
+                        <div class="admin-form-group">
+
+                            <label>
+                                Transmission
+                            </label>
+
+
+                            <select>
+
+
+                                <option selected>
+                                    Automatic
+                                </option>
+
+
+                                <option>
+                                    Manual
+                                </option>
+
+
+                            </select>
+
+
+                        </div>
+
+
+
+
+
+
+
+
+                        <div class="admin-form-group">
+
+                            <label>
+                                Engine
+                            </label>
+
+
+                            <input type="text" value="3.0L Turbo">
+
+
+                        </div>
+
+
+
+
+
+
+
+
+                        <div class="admin-form-group">
+
+                            <label>
+                                Mileage
+                            </label>
+
+
+                            <input type="text" value="12 km/l">
+
+
+                        </div>
+
+
+
+
+
+
+
+
+                        <div class="admin-form-group full">
+
+
+                            <label>
+                                Car Image URL
+                            </label>
+
+
+                            <input id="carImageInput" type="url"
+                                value="https://images.unsplash.com/photo-1555215695-3004980ad54e">
+
+
+                        </div>
+
+
+
+
+
+
+
+
+
+                        <div class="admin-form-group full">
+
+
+                            <label>
+                                Image Preview
+                            </label>
+
+
+                            <img id="imagePreview" src="https://images.unsplash.com/photo-1555215695-3004980ad54e"
+                                class="edit-preview">
+
+
+                        </div>
+
+
+
+
+
+
+
+
+                        <div class="admin-form-group full">
+
+
+                            <label>
+                                Description
+                            </label>
+
+
+                            <textarea>
+
+Luxury SUV with premium comfort and advanced technology.
+
+</textarea>
+
+
+                        </div>
+
+
+
+
+
+
+
+
+
+                        <div class="admin-form-group">
+
+
+                            <label>
+                                Status
+                            </label>
+
+
+                            <select>
+
+
+                                <option selected>
+                                    Available
+                                </option>
+
+
+                                <option>
+                                    Sold
+                                </option>
+
+
+                            </select>
+
+
+                        </div>
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <div class="edit-actions">
+
+
+                        <button class="save-btn" type="submit">
+
+                            Update Car
+
+                        </button>
+
+
+
+
+                        <button type="button" class="delete-btn">
+
+                            Delete Car
+
+                        </button>
+
+
+                    </div>
+
+
+
+
+
+                </form>
+
+
+
+            </div>
+
+
+
+
+
+
+        </main>
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <script>
+
+
+        const imageInput =
+            document.getElementById(
+                "carImageInput"
+            );
+
+
+        const preview =
+            document.getElementById(
+                "imagePreview"
+            );
+
+
+
+        imageInput.addEventListener(
+            "input",
+            () => {
+
+                preview.src =
+                    imageInput.value;
+
+            });
+
+
+
+    </script>
+
+    <script src="../assets/js/cars-data.js"></script>
+    <script src="../assets/js/edit-car.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bookings | AutoDrive Admin</title>
+
+<link rel="stylesheet" href="../assets/css/admin-style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+
+<div class="admin-logo">
+🚗 AutoDrive
+</div>
+
+
+
+<ul class="sidebar-menu">
+
+
+<li>
+<a href="dashboard.html">
+Dashboard
+</a>
+</li>
+
+
+<li>
+<a href="manage-cars.html">
+Manage Cars
+</a>
+</li>
+
+
+<li>
+<a href="add-car.html">
+Add Car
+</a>
+</li>
+
+
+<li class="active">
+<a href="bookings.html">
+Bookings
+</a>
+</li>
+
+
+<li>
+<a href="inquiries.html">
+Inquiries
+</a>
+</li>
+
+
+
+</ul>
+
+
+
+
+<button class="logout-btn">
+Logout
+</button>
+
+
+</aside>
+
+
+
+
+
+
+
+
+<!-- Main Content -->
+
+
+<main class="dashboard-content">
+
+
+
+
+
+<header class="dashboard-header">
+
+
+<div>
+
+<h1>
+Test Drive Bookings
+</h1>
+
+
+<p>
+Manage customer appointments
+</p>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<!-- Search -->
+
+
+<div class="car-filters">
+
+
+<input 
+type="text"
+placeholder="Search customer or car..."
+id="bookingSearch"
+>
+
+
+<select>
+
+<option>
+All Status
+</option>
+
+
+<option>
+Pending
+</option>
+
+
+<option>
+Approved
+</option>
+
+
+<option>
+Cancelled
+</option>
+
+
+</select>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- Booking Table -->
+
+
+<div class="panel">
+
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+
+<th>
+Customer
+</th>
+
+
+<th>
+Car
+</th>
+
+
+<th>
+Date
+</th>
+
+
+<th>
+Time
+</th>
+
+
+<th>
+Status
+</th>
+
+
+<th>
+Action
+</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+
+<tbody>
+
+
+
+<tr>
+
+
+<td>
+
+<div class="customer">
+
+<strong>
+John Smith
+</strong>
+
+<p>
+john@email.com
+</p>
+
+</div>
+
+</td>
+
+
+<td>
+BMW X5
+</td>
+
+
+<td>
+12 Aug 2026
+</td>
+
+
+<td>
+10:00 AM
+</td>
+
+
+<td>
+
+<span class="status pending">
+Pending
+</span>
+
+</td>
+
+
+<td>
+
+
+<button class="approve-btn">
+Approve
+</button>
+
+
+<button class="cancel-btn">
+Cancel
+</button>
+
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+<tr>
+
+
+<td>
+
+<div class="customer">
+
+<strong>
+Sarah Wilson
+</strong>
+
+<p>
+sarah@email.com
+</p>
+
+</div>
+
+</td>
+
+
+<td>
+Mercedes C-Class
+</td>
+
+
+<td>
+15 Aug 2026
+</td>
+
+
+<td>
+03:00 PM
+</td>
+
+
+<td>
+
+<span class="status approved">
+Approved
+</span>
+
+
+</td>
+
+
+<td>
+
+
+<button class="approve-btn">
+Approve
+</button>
+
+
+<button class="cancel-btn">
+Cancel
+</button>
+
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+<tr>
+
+
+<td>
+
+<div class="customer">
+
+<strong>
+Michael Brown
+</strong>
+
+<p>
+michael@email.com
+</p>
+
+</div>
+
+</td>
+
+
+<td>
+Toyota Camry
+</td>
+
+
+<td>
+18 Aug 2026
+</td>
+
+
+<td>
+05:00 PM
+</td>
+
+
+<td>
+
+<span class="status cancelled">
+Cancelled
+</span>
+
+
+</td>
+
+
+<td>
+
+
+<button class="approve-btn">
+Approve
+</button>
+
+
+<button class="cancel-btn">
+Cancel
+</button>
+
+
+
+</td>
+
+
+</tr>
+
+
+
+
+</tbody>
+
+
+</table>
+
+
+
+</div>
+
+
+
+
+
+
+</main>
+
+
+
+</div>
+
+
+
+
+
+<script src="../assets/js/customer-data.js"></script>
+<script src="../assets/js/bookings.js"></script>
+
+
+</body>
+
+</html>

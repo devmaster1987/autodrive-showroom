@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | AutoDrive Admin</title>
+
+
+<link rel="stylesheet" href="../assets/css/admin-style.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<div class="admin-layout">
+
+
+
+
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+
+<div class="admin-logo">
+
+🚗 AutoDrive
+
+</div>
+
+
+
+
+<ul class="sidebar-menu">
+
+
+<li class="active">
+
+<a href="dashboard.html">
+Dashboard
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="manage-cars.html">
+Manage Cars
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="add-car.html">
+Add New Car
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="bookings.html">
+Bookings
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="inquiries.html">
+Inquiries
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="../index.html">
+View Website
+</a>
+
+</li>
+
+
+
+</ul>
+
+
+
+
+<button 
+class="logout-btn"
+onclick="logout()">
+
+Logout
+
+</button>
+
+
+
+</aside>
+
+
+
+
+
+
+
+
+<!-- Main Content -->
+
+
+<main class="dashboard-content">
+
+
+
+
+
+<!-- Header -->
+
+
+<header class="dashboard-header">
+
+
+<div>
+
+
+<h1>
+Dashboard
+</h1>
+
+
+<p>
+Welcome back, Admin
+</p>
+
+
+</div>
+
+
+
+
+<div class="profile">
+
+
+<img 
+src="https://i.pravatar.cc/100"
+alt="Admin">
+
+
+<span>
+Admin
+</span>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+
+<!-- Stats -->
+
+
+<section class="stats-grid">
+
+
+
+<div class="dashboard-card">
+
+
+<div class="icon">
+🚗
+</div>
+
+
+<div>
+
+<h3>
+250
+</h3>
+
+
+<p>
+Total Cars
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="dashboard-card">
+
+
+<div class="icon">
+📅
+</div>
+
+
+<div>
+
+<h3>
+85
+</h3>
+
+
+<p>
+Test Drives
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="dashboard-card">
+
+
+<div class="icon">
+💬
+</div>
+
+
+<div>
+
+<h3>
+42
+</h3>
+
+
+<p>
+Inquiries
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="dashboard-card">
+
+
+<div class="icon">
+💰
+</div>
+
+
+<div>
+
+<h3>
+$85K
+</h3>
+
+
+<p>
+Monthly Sales
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- Dashboard Grid -->
+
+
+<section class="dashboard-grid">
+
+
+
+
+
+
+<!-- Recent Cars -->
+
+
+<div class="panel">
+
+
+<div class="panel-header">
+
+<h2>
+Recent Cars
+</h2>
+
+
+<a href="manage-cars.html">
+View All
+</a>
+
+
+</div>
+
+
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>
+Car
+</th>
+
+
+<th>
+Brand
+</th>
+
+
+<th>
+Price
+</th>
+
+
+<th>
+Status
+</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+<tbody>
+
+
+<tr>
+
+<td>
+BMW X5
+</td>
+
+
+<td>
+BMW
+</td>
+
+
+<td>
+$65,000
+</td>
+
+
+<td>
+<span class="status available">
+Available
+</span>
+</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+<td>
+Camry
+</td>
+
+
+<td>
+Toyota
+</td>
+
+
+<td>
+$35,000
+</td>
+
+
+<td>
+
+<span class="status sold">
+Sold
+</span>
+
+</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+<td>
+C-Class
+</td>
+
+
+<td>
+Mercedes
+</td>
+
+
+<td>
+$85,000
+</td>
+
+
+<td>
+
+<span class="status available">
+Available
+</span>
+
+</td>
+
+
+</tr>
+
+
+
+</tbody>
+
+
+</table>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- Bookings -->
+
+
+<div class="panel">
+
+
+<div class="panel-header">
+
+<h2>
+Latest Bookings
+</h2>
+
+<a href="bookings.html">
+View All
+</a>
+
+
+</div>
+
+
+
+
+
+<div class="booking-item">
+
+
+<div>
+
+<h4>
+John Smith
+</h4>
+
+<p>
+BMW X5 Test Drive
+</p>
+
+</div>
+
+
+<span>
+Today
+</span>
+
+
+</div>
+
+
+
+
+
+
+<div class="booking-item">
+
+
+<div>
+
+<h4>
+Sarah Wilson
+</h4>
+
+<p>
+Mercedes C-Class
+</p>
+
+</div>
+
+
+<span>
+Tomorrow
+</span>
+
+
+</div>
+
+
+
+
+
+<div class="booking-item">
+
+
+<div>
+
+<h4>
+Michael Brown
+</h4>
+
+<p>
+Toyota Camry
+</p>
+
+</div>
+
+
+<span>
+Friday
+</span>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- Quick Actions -->
+
+
+<section class="quick-actions">
+
+
+<h2>
+Quick Actions
+</h2>
+
+
+
+<div>
+
+
+<a href="add-car.html">
+➕ Add Car
+</a>
+
+
+<a href="bookings.html">
+📅 View Bookings
+</a>
+
+
+<a href="inquiries.html">
+💬 Messages
+</a>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+</main>
+
+
+
+</div>
+
+
+
+
+
+<script src="../assets/js/admin-script.js"></script>
+
+
+</body>
+
+</html>

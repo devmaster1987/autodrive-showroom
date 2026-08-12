@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Add Car | AutoDrive Admin</title>
+
+<link rel="stylesheet" href="../assets/css/admin-style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+
+<div class="admin-logo">
+🚗 AutoDrive
+</div>
+
+
+
+<ul class="sidebar-menu">
+
+
+<li>
+<a href="dashboard.html">
+Dashboard
+</a>
+</li>
+
+
+
+<li>
+<a href="manage-cars.html">
+Manage Cars
+</a>
+</li>
+
+
+
+<li class="active">
+<a href="add-car.html">
+Add Car
+</a>
+</li>
+
+
+
+<li>
+<a href="bookings.html">
+Bookings
+</a>
+</li>
+
+
+
+<li>
+<a href="inquiries.html">
+Inquiries
+</a>
+</li>
+
+
+
+</ul>
+
+
+
+<button class="logout-btn">
+Logout
+</button>
+
+
+</aside>
+
+
+
+
+
+
+
+
+
+<!-- Content -->
+
+<main class="dashboard-content">
+
+
+
+
+
+<header class="dashboard-header">
+
+
+<div>
+
+<h1>
+Add New Car
+</h1>
+
+<p>
+Add vehicle to showroom inventory
+</p>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<div class="form-panel">
+
+
+<form id="addCarForm">
+
+
+
+
+
+<div class="form-grid">
+
+
+
+
+
+<div class="admin-form-group">
+
+<label>
+Car Name
+</label>
+
+
+<input 
+type="text"
+placeholder="BMW X5"
+required>
+
+</div>
+
+
+
+
+
+
+
+<div class="admin-form-group">
+
+<label>
+Brand
+</label>
+
+
+<select>
+
+
+<option>
+BMW
+</option>
+
+
+<option>
+Toyota
+</option>
+
+
+<option>
+Mercedes
+</option>
+
+
+<option>
+Honda
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="admin-form-group">
+
+<label>
+Price
+</label>
+
+
+<input 
+type="number"
+placeholder="65000">
+
+</div>
+
+
+
+
+
+
+
+
+<div class="admin-form-group">
+
+<label>
+Year
+</label>
+
+
+<input 
+type="number"
+placeholder="2025">
+
+</div>
+
+
+
+
+
+
+
+
+<div class="admin-form-group">
+
+<label>
+Fuel Type
+</label>
+
+
+<select>
+
+
+<option>
+Petrol
+</option>
+
+
+<option>
+Diesel
+</option>
+
+
+<option>
+Hybrid
+</option>
+
+
+<option>
+Electric
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="admin-form-group">
+
+<label>
+Transmission
+</label>
+
+
+<select>
+
+
+<option>
+Automatic
+</option>
+
+
+<option>
+Manual
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="admin-form-group">
+
+<label>
+Engine
+</label>
+
+
+<input 
+type="text"
+placeholder="3.0L Turbo">
+
+</div>
+
+
+
+
+
+
+
+
+<div class="admin-form-group">
+
+<label>
+Mileage
+</label>
+
+
+<input 
+type="text"
+placeholder="12 km/l">
+
+</div>
+
+
+
+
+
+
+
+
+<div class="admin-form-group full">
+
+
+<label>
+Car Image URL
+</label>
+
+
+<input 
+type="url"
+placeholder="https://image-url.com/car.jpg">
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="admin-form-group full">
+
+
+<label>
+Description
+</label>
+
+
+<textarea
+placeholder="Car description">
+</textarea>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="admin-form-group">
+
+
+<label>
+Status
+</label>
+
+
+<select>
+
+
+<option>
+Available
+</option>
+
+
+<option>
+Sold
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<button 
+class="save-btn"
+type="submit">
+
+Save Car
+
+</button>
+
+
+
+
+
+</form>
+
+
+</div>
+
+
+
+
+
+
+</main>
+
+
+
+</div>
+
+
+
+
+
+
+<script src="../assets/js/cars-data.js"></script>
+<script src="../assets/js/add-car.js"></script>
+
+
+</body>
+
+</html>

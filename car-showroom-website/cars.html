@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cars | AutoDrive</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+                AutoDrive
+            </div>
+
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="cars.html">Cars</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+
+            <a href="book-test-drive.html" class="btn">
+                Book Test Drive
+            </a>
+
+
+        </nav>
+
+    </header>
+
+
+
+
+
+    <!-- Cars Hero -->
+
+    <section class="page-hero">
+
+        <h1>
+            Find Your Perfect Car
+        </h1>
+
+        <p>
+            Explore our premium collection of vehicles
+        </p>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- Filter Section -->
+
+    <section class="cars-s ection">
+
+
+        <div class="filters">
+
+
+            <input type="text" id="searchCar" placeholder="Search car...">
+
+
+
+            <select id="brandFilter">
+
+                <option value="all">
+                    All Brands
+                </option>
+
+                <option value="BMW">
+                    BMW
+                </option>
+
+                <option value="Toyota">
+                    Toyota
+                </option>
+
+                <option value="Mercedes">
+                    Mercedes
+                </option>
+
+                <option value="Honda">
+                    Honda
+                </option>
+
+            </select>
+
+
+
+
+            <!-- <select id="fuelFilter">
+
+                <option value="all">
+                    All Fuel Types
+                </option>
+
+                <option value="Petrol">
+                    Petrol
+                </option>
+
+                <option value="Diesel">
+                    Diesel
+                </option>
+
+                <option value="Hybrid">
+                    Hybrid
+                </option>
+
+                <option value="Electric">
+                    Electric
+                </option>
+
+            </select>
+ -->
+
+
+
+            <select id="priceFilter">
+
+                <option value="all">
+                    All Prices
+                </option>
+
+                <option value="low">
+                    Below $40,000
+                </option>
+
+                <option value="medium">
+                    $40,000 - $70,000
+                </option>
+
+                <option value="high">
+                    Above $70,000
+                </option>
+
+            </select>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- Cars Grid -->
+
+
+        <div class="car-container" id="carList">
+
+            <!-- Car cards will be dynamically generated here -->   
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+    <footer class="footer">
+
+
+        <div>
+
+            <h3>
+                AutoDrive
+            </h3>
+
+            <p>
+                Premium car showroom experience.
+            </p>
+
+        </div>
+
+
+
+        <div>
+
+            <h4>
+                Contact
+            </h4>
+
+            <p>
+                info@autodrive.com
+            </p>
+
+        </div>
+
+
+
+        <div>
+
+            <h4>
+                Links
+            </h4>
+
+            <a href="cars.html">
+                Cars
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </div>
+
+
+    </footer>
+
+
+
+
+
+<script src="assets/js/cars-data.js"></script>
+<script src="assets/js/filter.js"></script>
+<script src="assets/js/cars-list.js"></script>
+
+
+</body>
+
+</html>

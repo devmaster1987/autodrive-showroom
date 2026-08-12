@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Cars | AutoDrive Admin</title>
+
+    <link rel="stylesheet" href="../assets/css/admin-style.css">
+
+</head>
+
+
+<body>
+
+
+    <div class="admin-layout">
+
+
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+
+            <div class="admin-logo">
+                🚗 AutoDrive
+            </div>
+
+
+            <ul class="sidebar-menu">
+
+
+                <li>
+                    <a href="dashboard.html">
+                        Dashboard
+                    </a>
+                </li>
+
+
+                <li class="active">
+                    <a href="manage-cars.html">
+                        Manage Cars
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="add-car.html">
+                        Add Car
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="bookings.html">
+                        Bookings
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="inquiries.html">
+                        Inquiries
+                    </a>
+                </li>
+
+
+            </ul>
+
+
+
+            <button class="logout-btn">
+                Logout
+            </button>
+
+
+
+        </aside>
+
+
+
+
+
+
+
+        <!-- Main -->
+
+        <main class="dashboard-content">
+
+
+
+
+
+            <header class="dashboard-header">
+
+
+                <div>
+
+                    <h1>
+                        Manage Cars
+                    </h1>
+
+
+                    <p>
+                        View and manage showroom inventory
+                    </p>
+
+
+                </div>
+
+
+
+                <a href="add-car.html" class="login-btn">
+
+                    + Add New Car
+
+                </a>
+
+
+            </header>
+
+
+
+
+
+
+
+
+            <!-- Filters -->
+
+
+            <div class="car-filters">
+
+
+                <input type="text" id="carSearch" placeholder="Search car...">
+
+
+
+
+                <select id="brandSearch">
+
+
+                    <option>
+                        All Brands
+                    </option>
+
+
+                    <option>
+                        BMW
+                    </option>
+
+
+                    <option>
+                        Toyota
+                    </option>
+
+
+                    <option>
+                        Mercedes
+                    </option>
+
+
+                    <option>
+                        Honda
+                    </option>
+
+
+                </select>
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Cars Table -->
+
+
+            <div class="panel">
+
+
+
+                <table id="carsTable">
+
+
+                    <thead>
+
+
+                        <tr>
+
+                            <th>
+                                Image
+                            </th>
+
+
+                            <th>
+                                Car Name
+                            </th>
+
+
+                            <th>
+                                Brand
+                            </th>
+
+
+                            <th>
+                                Price
+                            </th>
+
+
+                            <th>
+                                Status
+                            </th>
+
+
+                            <th>
+                                Action
+                            </th>
+
+
+                        </tr>
+
+
+                    </thead>
+
+
+
+
+
+                    <tbody>
+
+
+
+                        <tr>
+
+
+                            <td>
+
+                                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e"
+                                    class="table-car-img">
+
+                            </td>
+
+
+                            <td>
+                                BMW X5
+                            </td>
+
+
+                            <td>
+                                BMW
+                            </td>
+
+
+                            <td>
+                                $65,000
+                            </td>
+
+
+                            <td>
+
+                                <span class="status available">
+                                    Available
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <a href="edit-car.html" class="edit-btn">
+                                    Edit
+                                </a>
+
+
+                                <button class="delete-btn">
+                                    Delete
+                                </button>
+
+
+                            </td>
+
+
+
+                        </tr>
+
+
+
+
+
+
+
+                        <tr>
+
+
+                            <td>
+
+                                <img src="https://images.unsplash.com/photo-1623869675781-80aa31012a5a"
+                                    class="table-car-img">
+
+                            </td>
+
+
+                            <td>
+                                Toyota Camry
+                            </td>
+
+
+                            <td>
+                                Toyota
+                            </td>
+
+
+                            <td>
+                                $35,000
+                            </td>
+
+
+                            <td>
+
+                                <span class="status sold">
+                                    Sold
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <a href="edit-car.html" class="edit-btn">
+                                    Edit
+                                </a>
+
+
+                                <button class="delete-btn">
+                                    Delete
+                                </button>
+
+
+                            </td>
+
+
+                        </tr>
+
+
+
+
+
+
+
+
+                        <tr>
+
+
+                            <td>
+
+                                <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8"
+                                    class="table-car-img">
+
+                            </td>
+
+
+                            <td>
+                                Mercedes C-Class
+                            </td>
+
+
+                            <td>
+                                Mercedes
+                            </td>
+
+
+                            <td>
+                                $85,000
+                            </td>
+
+
+                            <td>
+
+                                <span class="status available">
+                                    Available
+                                </span>
+
+
+                            </td>
+
+
+                            <td>
+
+                                <a href="edit-car.html" class="edit-btn">
+                                    Edit
+                                </a>
+
+
+                                <button class="delete-btn">
+                                    Delete
+                                </button>
+
+
+                            </td>
+
+
+                        </tr>
+
+
+
+                    </tbody>
+
+
+                </table>
+
+
+
+            </div>
+
+
+
+
+
+        </main>
+
+
+
+    </div>
+
+
+
+
+
+
+   <script src="../assets/js/cars-data.js"></script>
+<script src="../assets/js/manage-cars.js"></script>
+
+
+</body>
+
+</html>
